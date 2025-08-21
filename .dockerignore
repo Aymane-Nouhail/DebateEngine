@@ -1,0 +1,13 @@
+**/__pycache__
+**/*.pyc
+.venv
+node_modules
+.next
+dist
+build
+Dockerfile*
+docker-compose.yml
+.git
+.gitignore
+*.log
+*.env
